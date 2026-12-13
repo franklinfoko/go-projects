@@ -1,0 +1,9 @@
+prix <- 2
+somme <- 0
+AFFICHER "Prix: 2 dollars"
+TANT QUE somme < prix FAIRE
+    LIRE piece
+    somme <- somme + piece
+SI somme > prix ALORS
+    AFFICHER "Monnaie renduw: ", somme - prix
+AFFICHER "Voici votre boisson"
